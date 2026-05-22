@@ -1,0 +1,7 @@
+customer_id,name,email,signup_date,plan,country
+1,Asha Rao,asha@example.com,2026-01-02,pro,IN
+2,Noah Kim,noah@example.com,2026-01-03,free,US
+3,Mina Patel,,2026-01-04,pro,IN
+4,Luca Chen,luca@example.com,,team,SG
+5,Asha Rao,asha@example.com,2026-01-02,pro,IN
+

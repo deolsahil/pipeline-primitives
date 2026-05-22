@@ -1,0 +1,4 @@
+{"event_id":"evt_001","customer_id":"1","event_type":"signup","occurred_at":"2026-02-01T09:00:00Z"}
+{"event_id":"evt_002","customer_id":"1","event_type":"upgrade","occurred_at":"2026-02-02T11:30:00Z"}
+{"event_id":"evt_003","customer_id":"2","event_type":"signup","occurred_at":"2026-02-03T14:15:00Z"}
+
